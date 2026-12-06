@@ -80,3 +80,7 @@ Bu kılavuz, tüm akademik topluluğun ve geliştiricilerin katkılarına açık
 ## 📜 Lisans
 
 Bu proje **MIT Lisansı** altında lisanslanmıştır. Geliştirilen kılavuzlar ve yönergeler akademik, eğitimsel ve ticari tüm çalışmalarda özgürce kullanılabilir.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
