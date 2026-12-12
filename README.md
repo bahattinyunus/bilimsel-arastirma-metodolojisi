@@ -81,10 +81,12 @@ Bu kılavuz, tüm akademik topluluğun ve geliştiricilerin katkılarına açık
 
 Bu proje **MIT Lisansı** altında lisanslanmıştır. Geliştirilen kılavuzlar ve yönergeler akademik, eğitimsel ve ticari tüm çalışmalarda özgürce kullanılabilir.
 
+---
+
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Software & Open Source" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
